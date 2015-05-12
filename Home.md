@@ -1,1 +1,1 @@
-[RancanganTBprogress3](file:///D:/My%20Data/Data%20Semester%202/PBO%20JAVA/tb/TB_fix.htm)
+[RancanganTB3](https://e.edim.co/67506145/tb_fix2.docx?Expires=1431402329&Signature=Wqf0GIQH4bIIv7kit2sS71ypzoOecEM30ZwEP589xRxICisNYbGIRisUB2qf15QRdxyBS6C8Zr8s-87A8c2tBltUZwsuEb7gUURqIkMmLQ4bzIlxltJTx1bALiSOwgQ-MXghNO4KEHWZqnsGPAKHz89q4BvuE5aSQ0Sym~f6ENV6u1MkEtb~kn0ZYFghd-Joer0Ofq6GMrMcRu99o-1WSKpHne9cyLfRLw3NKnfChgbsuPUhTQe-bUI~6wnW0jWHRond3UlI3u7gGkztrcksEghE-F2frJgyHl9FNgKMFF5Mz56a~Mtg0u6E9TRVy20UJCPHDrc2BqlOGuelLXq3Wg__&Key-Pair-Id=APKAIJNVNRBLLSTGN23Q)
