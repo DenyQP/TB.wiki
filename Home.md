@@ -1,6 +1,6 @@
 Dikarenakan Link nya bisa rusak, maka file" rancangan dan TB saya taruh di UsersCloud,\
 
-Rancangan Final :
+Rancangan Final : 
 https://userscloud.com/mkj0tp1u9gwl/Diagram-TB-Final.docx
 https://userscloud.com/5s5qcubgul7c/Prepcode-dan-Test-Code-TB-Final.docx
 
